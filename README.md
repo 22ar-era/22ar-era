@@ -22,7 +22,6 @@
   <tr>
     <td align="center"><a href="https://www.instagram.com/anugrahariq_/"><img src="https://img.shields.io/badge/Instagram-0D1B2A?style=for-the-badge&logo=instagram&logoColor=7EC8E3" alt="Instagram" /></a></td>
     <td align="center"><a href="https://www.linkedin.com/in/ariq-dwi-anugrah-b7bb1736b"><img src="https://img.shields.io/badge/LinkedIn-0D1B2A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzdFQzhFMyI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a></td>
-    <td align="center"><a href="https://discord.com/users/768842972442787850"><img src="https://img.shields.io/badge/Discord-0D1B2A?style=for-the-badge&logo=discord&logoColor=7EC8E3" alt="Discord" /></a></td>
     <td align="center"><a href="mailto:dwiariq22@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D1B2A?style=for-the-badge&logo=gmail&logoColor=7EC8E3" alt="Gmail" /></a></td>
   </tr>
 </table>
