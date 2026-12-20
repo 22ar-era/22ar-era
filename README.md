@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <sub>informatics engineering @ brawijaya university • web dev • ui/ux • iot • research</sub>
+  <sub>informatics engineering • web dev • ui/ux • iot • research</sub>
 </p>
 
 <table align="center">
